@@ -1,0 +1,55 @@
+{
+  "name": "Turnamen Bola Voli Desa",
+  "points_win": 3,
+  "points_loss": 0,
+  "avoid_rematch": true,
+  "teams": [
+    {
+      "id": "team_208105",
+      "name": "q",
+      "seed": 1
+    },
+    {
+      "id": "team_297477",
+      "name": "w",
+      "seed": 2
+    },
+    {
+      "id": "team_351841",
+      "name": "e",
+      "seed": 3
+    },
+    {
+      "id": "team_420178",
+      "name": "r",
+      "seed": 4
+    },
+    {
+      "id": "team_179775",
+      "name": "t",
+      "seed": 5
+    }
+  ],
+  "rounds": [
+    {
+      "number": 1,
+      "matches": [
+        {
+          "home": "team_208105",
+          "away": "team_297477",
+          "score": "25-1"
+        },
+        {
+          "home": "team_351841",
+          "away": "team_420178",
+          "score": "25-1"
+        },
+        {
+          "home": "team_179775",
+          "away": "BYE",
+          "score": ""
+        }
+      ]
+    }
+  ]
+}
